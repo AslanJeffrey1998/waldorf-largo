@@ -62,3 +62,4 @@ Learn the modulation matrix before you touch presets. Pick one source and one de
 Waldorf Largo is a product of Waldorf Music. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Patch behavior and parameter names may differ between versions.
 
 <!-- m:5177363f1f -->
+
